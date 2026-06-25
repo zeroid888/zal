@@ -1,0 +1,10 @@
+{
+  "name": "zal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Зал — персональный фитнес-трекер (PWA, offline, GitHub Pages)",
+  "scripts": {
+    "test": "node tests/progression.test.mjs"
+  }
+}

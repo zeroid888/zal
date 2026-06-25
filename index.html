@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Зал</title>
+  <meta name="description" content="Персональный фитнес-трекер: лог весов, прогрессия, недельный объём. Оффлайн." />
+  <meta name="theme-color" content="#0f1216" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <!-- iOS PWA -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Зал" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" href="./icons/icon-192.png" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <main id="app" class="app"><div class="screen"><div class="card muted">Загрузка…</div></div></main>
+
+  <div id="restbar" class="restbar hidden">
+    <button id="rest-minus" class="rest-btn" aria-label="минус 15 секунд">−15</button>
+    <div class="rest-mid">
+      <span class="rest-label">Отдых</span>
+      <span id="restbar-time" class="rest-time">0:00</span>
+    </div>
+    <button id="rest-plus" class="rest-btn" aria-label="плюс 15 секунд">+15</button>
+    <button id="rest-skip" class="rest-btn" aria-label="пропустить">✕</button>
+  </div>
+
+  <nav id="nav" class="nav" aria-label="Навигация"></nav>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
